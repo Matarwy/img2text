@@ -3,6 +3,8 @@ import pytesseract
 from os import path
 from docx import Document
 
+import utils.transport
+import utils.session
 # Create a new Word document
 doc = Document()
 for i in range(1, 31):
